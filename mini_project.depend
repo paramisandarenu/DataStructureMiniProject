@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1779555026 source:d:\parami\susl\susl 02nd year 01st semester\data structures and algorithms (pst 21207)\mini_project\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<windows.h>
+	<unistd.h>
+
