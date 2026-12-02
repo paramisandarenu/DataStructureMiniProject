@@ -16,3 +16,10 @@ A mini project developed for the Data Structures & Algorithms subject. This cons
 ## Project Type
 
 Second Year Academic Project
+
+## Author
+
+**Parami Sandarenu Perera**
+
+Computer Sciences and Technology Undergraduate  
+Sabaragamuwa University of Sri Lanka
